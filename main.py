@@ -1,3 +1,4 @@
+from pathlib import Path
 import cv2
 import mediapipe as mp
 import numpy as np
@@ -29,7 +30,7 @@ hands = mp_hands.Hands(
 
 f = open('test.txt', 'w')
 
-file = np.genfromtxt('python/Sign_Language/dataSet.txt', delimiter=',')
+file = np.genfromtxt(Path(__file__).parent / 'data' / 'dataSet.txt', delimiter=',')
 angleFile = file[:,:-1]
 labelFile = file[:,-1]
 angle = angleFile.astype(np.float32)

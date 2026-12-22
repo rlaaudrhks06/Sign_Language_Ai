@@ -13,13 +13,13 @@
 
 ## 실행
 
-```bash
-pip install opencv-python mediapipe numpy pandas keyboard
-python Project-training.py
-```
+Python 3.12 이하에서 실행한다. 이후 버전의 `mediapipe`에는 이 코드가 쓰는 기능이 없어 버전을 고정했다.
 
-코드가 데이터를 `python/Sign_Language/dataSet.txt`에서 읽으므로, 실행 전에 `dataSet.txt`를 그 위치에 두거나 코드의 경로를 바꾼다.
+```bash
+pip install -r requirements.txt
+python main.py
+```
 
 ## 데이터
 
-`dataSet.txt`는 한 행이 각도 15개와 동작 번호로 이루어진다. 동작마다 550행이 있다.
+`data/dataSet.txt`는 한 행이 각도 15개와 동작 번호로 이루어진다. 동작마다 550행이 있다.
